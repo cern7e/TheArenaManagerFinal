@@ -24,5 +24,10 @@ public abstract class Interactable : MonoBehaviour
         Debug.Log(gameObject.name + " touched the player -> " + GetDescription());
     }
 
+    public virtual void Describe()
+    {
+        Debug.Log(gameObject.name + ": " + GetDescription());
+    }
+
     public abstract string GetDescription();
 }
