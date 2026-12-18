@@ -46,4 +46,9 @@ public class Enemy : Interactable
         player.TakeDamage(amount);
         Debug.Log("Player hit. Health: " + player.Health);
     }
+
+    public override string GetDescription()
+    {
+        return "Enemy: deals " + amount + " damage on touch";
+    }
 }

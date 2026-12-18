@@ -8,4 +8,9 @@ public class Bomb : Interactable
         player.TakeDamage(amount);
         Debug.Log("BOOM! Player Health: " + player.Health);
     }
+
+    public override string GetDescription()
+    {
+        return "Bomb: explodes for " + amount + " damage";
+    }
 }

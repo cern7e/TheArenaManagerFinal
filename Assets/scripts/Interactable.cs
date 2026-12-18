@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Interactable : MonoBehaviour
+public abstract class Interactable : MonoBehaviour
 {
     [SerializeField] protected float amount = 10f;
     [SerializeField] protected bool destroyOnTouch = false;
@@ -21,6 +21,8 @@ public class Interactable : MonoBehaviour
 
     protected virtual void Apply(Player player)
     {
-        Debug.Log(gameObject.name + " touched the player");
+        Debug.Log(gameObject.name + " touched the player -> " + GetDescription());
     }
+
+    public abstract string GetDescription();
 }

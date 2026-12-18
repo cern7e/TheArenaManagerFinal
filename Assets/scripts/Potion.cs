@@ -8,4 +8,9 @@ public class Potion : Interactable
         player.Heal(amount);
         Debug.Log("Player healed. Health: " + player.Health);
     }
+
+    public override string GetDescription()
+    {
+        return "Potion: heals " + amount + " health";
+    }
 }
