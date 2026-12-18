@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Player : MonoBehaviour
+public class Player : MonoBehaviour, IDamageable
 {
     [SerializeField] private float moveSpeed = 5f;
     [SerializeField] private float maxHealth = 100f;
@@ -102,11 +102,14 @@ public class Player : MonoBehaviour
 
         foreach (Collider2D hit in hits)
         {
-            Enemy enemy = hit.GetComponent<Enemy>();
+            if (hit.gameObject == gameObject)
+                continue;
 
-            if (enemy != null)
+            IDamageable target = hit.GetComponent<IDamageable>();
+
+            if (target != null)
             {
-                enemy.TakeDamage(weapon.Damage);
+                target.TakeDamage(weapon.Damage);
             }
         }
     }

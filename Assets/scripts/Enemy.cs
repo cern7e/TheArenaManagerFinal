@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Enemy : Interactable
+public class Enemy : Interactable, IDamageable
 {
     [SerializeField] private float maxHealth = 50f;
 
