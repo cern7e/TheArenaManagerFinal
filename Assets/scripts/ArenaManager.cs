@@ -7,7 +7,7 @@ public class ArenaManager : MonoBehaviour
 
     private void Start()
     {
-        Interactable[] found = FindObjectsByType<Interactable>(FindObjectsSortMode.None);
+        Interactable[] found = FindObjectsByType<Interactable>();
         interactables.AddRange(found);
 
         Debug.Log("Arena has " + interactables.Count + " objects:");
