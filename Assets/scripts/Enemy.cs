@@ -43,7 +43,7 @@ public class Enemy : Interactable
     protected override void Apply(Player player)
     {
         base.Apply(player);
-        player.Health -= amount;
+        player.TakeDamage(amount);
         Debug.Log("Player hit. Health: " + player.Health);
     }
 }

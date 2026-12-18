@@ -5,7 +5,7 @@ public class Bomb : Interactable
     protected override void Apply(Player player)
     {
         base.Apply(player);
-        player.Health -= amount;
+        player.TakeDamage(amount);
         Debug.Log("BOOM! Player Health: " + player.Health);
     }
 }
