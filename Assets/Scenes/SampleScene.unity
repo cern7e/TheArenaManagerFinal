@@ -1612,7 +1612,7 @@ GameObject:
   - component: {fileID: 982400494}
   - component: {fileID: 982400493}
   m_Layer: 0
-  m_Name: Hexagon Point Top 2
+  m_Name: Bomb2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1773,7 +1773,7 @@ GameObject:
   - component: {fileID: 1467861503}
   - component: {fileID: 1467861502}
   m_Layer: 0
-  m_Name: Hexagon Point Top
+  m_Name: Bomb1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
